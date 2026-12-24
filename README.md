@@ -6,7 +6,9 @@ Her dönem kusursuz bir plan yapıp hiçbir maddesine başlayamayan bir öğrenc
 
 [![Bu Dönem Farklı](gorsel/kapak.jpg)](https://github.com/adnn-mert/bu-donem-farkli/releases/latest)
 
-*English: a 4-minute, code-only chalk film about a student who makes the perfect plan every semester and never starts it. Download `index.html` and open it in Chrome, or get the video from Releases. On-screen text is Turkish.*
+> **Referans:** Bu film, Avenox'un [avenoxai/tebesir](https://github.com/avenoxai/tebesir) filmi sayesinde var. Tamamı kodla yapılmış bir tebeşir filmi fikrini orada gördük, çok beğendik ve referans aldık. Önce onu izle, emeği çok.
+
+*English: a 4-minute, code-only chalk film about a student who makes the perfect plan every semester and never starts it. Download `index.html` and open it in Chrome, or get the video from Releases. On-screen text is Turkish. Inspired by [avenoxai/tebesir](https://github.com/avenoxai/tebesir).*
 
 ## Hemen izle
 
@@ -97,7 +99,7 @@ python -m venv .venv
 
 ## Teşekkür
 
-Kara tahta fikri [avenoxai/tebesir](https://github.com/avenoxai/tebesir) filminden ilham aldı. Kod sıfırdan yazıldı.
+En büyük teşekkür Avenox'a. [avenoxai/tebesir](https://github.com/avenoxai/tebesir) bu işin referansı: kara tahta, kendi kendine yazan tebeşir, pencereden vuran ışık, iz bırakan silgi ve "her şey kodla" fikri oradan geliyor. Bu sayfanın düzeninde de onun reposunu örnek aldık. Hikaye, karakterler ve kod bu film için sıfırdan yapıldı.
 
 Claude, Anthropic'in markasıdır. Bu bir hayran işi, Anthropic ile resmi bir bağı yok.
 
