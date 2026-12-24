@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Bu Dönem Farklı</title>
+<style>html,body{margin:0;height:100%;background:#070908;display:grid;place-items:center;overflow:hidden}canvas{width:min(100vw,177.78vh);height:auto;cursor:pointer}</style></head>
+<body><canvas id="c"></canvas>
+<script src="timeline.js"></script><script src="pen.js"></script><script src="engine.js"></script><script src="actor.js"></script><script src="props.js"></script>
+<script>
+// one file per scene; a missing or broken scene must not stop the others
+for (const s of TIMELINE.scenes) document.write(`<script src="scenes/${s.id}.js" onerror="0"><\/script>`);
+</script>
+<script>
+const q = new URLSearchParams(location.search), w = +(q.get('w') || 1600), h = Math.round(w * 9 / 16);
+CHALK.film.init(document.getElementById('c'), w, h);
+if (!q.has('tool')) {   // live preview: click = play/pause, arrows = seek 5 s, #42.5 = start time
+  const a = new Audio('../audio/out/mix.wav'); let base = +(location.hash.slice(1) || 0), t0 = 0, on = false, T = base;
+  const draw = () => { if (on) { T = a.duration ? a.currentTime : base + (performance.now() - t0) / 1000; } CHALK.film.renderAt(Math.min(T, TIMELINE.total - .01)); requestAnimationFrame(draw); };
+  const go = () => { on = !on; if (on) { t0 = performance.now(); base = T; a.currentTime = T; a.play().catch(() => 0); } else a.pause(); };
+  onclick = go; onkeydown = e => { if (e.key === ' ') go(); const d = { ArrowRight: 5, ArrowLeft: -5 }[e.key]; if (d) { T = Math.max(0, T + d); base = T; t0 = performance.now(); a.currentTime = T; } };
+  draw();
+}
+</script></body></html>

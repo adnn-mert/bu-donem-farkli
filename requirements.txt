@@ -1,0 +1,7 @@
+numpy
+scipy
+numba
+pillow
+playwright
+imageio-ffmpeg
+soundfile

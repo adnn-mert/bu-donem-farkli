@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.jpg binary
+*.webp binary
+index.html linguist-generated=true
+film/index.html linguist-generated=false
